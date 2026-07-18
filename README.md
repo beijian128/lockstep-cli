@@ -41,11 +41,12 @@ npm run test
 ### 运行完整锁步演示
 
 ```bash
-# 终端 1 — 中继服务器
-cd ~/Desktop/github/lockstep-server && go run main.go
+# 终端 1 — 中继服务器（克隆并启动）
+git clone https://github.com/beijian128/lockstep-server
+cd lockstep-server && go run main.go
 
 # 终端 2 — 客户端开发服务器
-cd ~/Desktop/github/lockstop-client/bounce-lockstep-example && npm run dev
+cd bounce-lockstep-example && npm run dev
 
 # 打开两个浏览器标签页访问 http://localhost:5173
 # 在每个标签页中点击 "Start Matchmaking"
@@ -123,6 +124,7 @@ Bounce 是确定性的 — 在任何 IEEE 754 兼容平台上，相同输入产�
 
 - [Bounce 官网](https://perplex.gg/bounce) — 演示、API 文档
 - [Bounce 代码仓库](https://codeberg.org/perplexdotgg/bounce)
+- [中继服务器](https://github.com/beijian128/lockstep-server) — 锁步示例配套 Go 中继服务器
 - [npm: @perplexdotgg/bounce](https://www.npmjs.com/package/@perplexdotgg/bounce)
 - [npm: @perplexdotgg/bounce-character-controller](https://www.npmjs.com/package/@perplexdotgg/bounce-character-controller)
 
