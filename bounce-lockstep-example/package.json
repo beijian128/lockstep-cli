@@ -1,0 +1,22 @@
+{
+  "name": "bounce-lockstep-example",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/three": "^0.182.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "three": "^0.182.0",
+    "@perplexdotgg/bounce": "^1.9.0",
+    "@perplexdotgg/bounce-character-controller": "^0.3.0"
+  }
+}

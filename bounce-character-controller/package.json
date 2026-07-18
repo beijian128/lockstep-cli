@@ -1,0 +1,44 @@
+{
+  "name": "@perplexdotgg/bounce-character-controller",
+  "version": "0.3.0",
+  "description": "Reference character controller implementation for the Bounce physics engine",
+  "repository": {
+    "type": "git",
+    "url": "https://codeberg.org/perplexdotgg/bounce-character-controller"
+  },
+  "funding": "https://opencollective.com/perplexgg",
+  "license": "MIT",
+  "author": "perplex.gg",
+  "type": "module",
+  "main": "build/bounce-character-controller.js",
+  "types": "build/index.d.ts",
+  "directories": {
+    "test": "tests"
+  },
+  "files": [
+    "build",
+    "package.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && vite build",
+    "watch": "tsc --watch",
+    "test": "vitest",
+    "bench": "vitest bench"
+  },
+  "peerDependencies": {
+    "@perplexdotgg/bounce": "^1.6.0"
+  },
+  "devDependencies": {
+    "monomorph": "^2.1.0",
+    "@perplexdotgg/bounce": "^1.6.0",
+    "@types/node": "^25.0.10",
+    "ts-node": "^10.9.2",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-dts": "^4.5.4",
+    "vitest": "^4.0.18"
+  }
+}

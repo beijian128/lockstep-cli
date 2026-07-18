@@ -1,0 +1,27 @@
+# node
+node_modules/
+.pnpm/
+
+# build
+dist/
+*.tsbuildinfo
+
+# env
+.env
+.env.*
+
+# editor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# misc
+*.log
+
+articles/
+benchmarks/
+src/
+build/ecs*
+build/*.map

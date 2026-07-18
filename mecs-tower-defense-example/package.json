@@ -1,0 +1,29 @@
+{
+  "name": "mecs-tower-defense-example",
+  "description": "Collapse of the Colorless Colluders - A Free Tower Defense Template Project in TypeScript",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "types": "./src/types.d.ts",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && npm run copy-draco-windows",
+    "preview": "vite preview",
+    "copy-draco-macos": "cp src/assets/draco*.* dist/assets/",
+    "copy-draco-windows": "copy src\\assets\\draco*.* dist\\assets\\"
+  },
+  "devDependencies": {
+    "@types/three": "^0.182.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "async-dependency-graph": "^1.1.5",
+    "camera-controls": "^3.1.2",
+    "monomorph": "^2.1.0",
+    "three": "^0.182.0",
+    "@perplexdotgg/bounce": "^1.7.0",
+    "@perplexdotgg/mecs": "^0.5.1"
+  }
+}

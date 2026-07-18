@@ -1,0 +1,24 @@
+# node
+node_modules/
+.pnpm/
+
+# build
+dist/
+build/
+*.tsbuildinfo
+
+# env
+.env
+.env.*
+
+# editor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# misc
+*.log
+
+.npmrc

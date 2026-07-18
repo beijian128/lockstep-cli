@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MECS Tower Defense Example</title>
+    <!-- The source code is freely available at https://codeberg.org/perplexdotgg/mecs-tower-defense-example -->
+    <link rel="prefetch" href="./assets/draco_wasm_wrapper.js" />
+    <link rel="prefetch" href="./assets/draco_decoder.wasm" />
+  </head>
+  <body style="margin: 0; padding: 0; height: 100%; width: 100%; display: flex;">
+    <canvas style="width: 100%; max-width: 100%; height: 100%; max-height: 100%;" id="canvas"></canvas>
+    <script type="module" src="src/gameLoop.ts"></script>
+    <!-- threejs inspector is z-index 9999 -->
+    <div id="aboutModalOverlay" style="display: none; z-index: 10001; position: fixed; top: 0; bottom: 0; left: 0; right: 0; background: #00000088;"></div>
+    <div id="aboutModal" style="z-index: 10002;">
+      <div>
+        This is a free template project that combines the following libraries:
+        <ul>
+          <li><b>MECS</b> for Entity Management</li>
+          <li><b>Three.js</b> w/ TSL for Rendering</li>
+          <li><b>Bounce</b> for Physics</li>
+        </ul>
+        The full source code for this project is available, see the <a onClick="event.stopPropagation();" href="https://codeberg.org/perplexdotgg/mecs-tower-defense-example" target="_blank" rel="noopener noreferrer">Git repo on Codeberg</a><br/>
+      </div>
+    </div>
+    <style>
+      #aboutModal {
+        display: none;
+        position: absolute;
+        top: 5rem;
+        font-family: sans-serif;
+        width: min(24rem, 90dvw);
+        margin: 0 auto;
+        left: min(1rem, 5dvw);
+        right: min(1rem, 5dvw);
+        max-height: 80dvh;
+        overflow: auto;
+        padding: 1rem;
+        background: #1e1e24;
+      }
+
+      @media screen and (min-width: 60em) {
+        #aboutModal {
+          right: 24rem;
+          left: auto;
+        }
+      }
+    </style>
+  </body>
+</html>

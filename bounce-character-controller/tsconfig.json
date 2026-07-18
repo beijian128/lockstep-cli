@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "downlevelIteration": false,
+    "target": "ES2021",
+    "lib": ["dom", "dom.iterable", "ES2015", "ES2016", "ES2017", "ES2018", "ES2019", "ES2020", "ES2021", "ESnext"],
+    "declaration": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "sourceMap": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "outDir": "build",
+    "newLine": "lf",
+    "preserveConstEnums": true
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "@perplexdotgg/bounce",
+  "version": "1.9.0",
+  "license": "MIT",
+  "description": "Bounce",
+  "main": "./build/bounce.js",
+  "types": "./build/bounce.d.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "watch": "tsc --watch",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "monomorph": "^2.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "ts-node": "^10.9.2",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.2",
+    "vite-plugin-conditional-compiler": "^0.4.0",
+    "vite-plugin-dts": "^4.5.4",
+    "vitest": "^4.1.1"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://codeberg.org/perplexdotgg/bounce"
+  },
+  "funding": "https://opencollective.com/perplexgg"
+}

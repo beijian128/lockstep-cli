@@ -1,0 +1,24 @@
+{
+  "name": "bounce-character-controller-example",
+  "private": true,
+  "version": "1.2.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && npm run copy-draco-windows",
+    "preview": "vite preview",
+    "copy-draco-macos": "cp src/assets/draco*.* dist/assets/",
+    "copy-draco-windows": "copy src\\assets\\draco*.* dist\\assets\\"
+  },
+  "devDependencies": {
+    "@types/three": "^0.182.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "three": "^0.182.0",
+    "@perplexdotgg/bounce": "^1.6.0",
+    "@perplexdotgg/bounce-character-controller": "^0.3.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "lockstep-client",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "5173"],
+      "port": 5173,
+      "cwd": "C:\\Users\\97605\\Desktop\\github\\lockstop-client\\bounce-lockstep-example"
+    }
+  ]
+}
